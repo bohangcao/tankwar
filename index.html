@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>坦克大战 - Hello Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="hud">
+    <div class="left">
+      <span id="score">得分：0</span>
+      <span id="lives">生命：3</span>
+      <span id="level">关卡：1</span>
+    </div>
+    <div class="right">
+      <button id="btn-start">开始</button>
+      <button id="btn-pause">暂停</button>
+      <button id="btn-restart">重开</button>
+    </div>
+  </div>
+
+  <div class="canvas-wrap">
+    <canvas id="game" width="960" height="540"></canvas>
+  </div>
+
+  <div class="help">
+    操作：W/A/S/D 或 方向键移动与转向，J/空格 开火。
+  </div>
+
+  <script src="src/main.js"></script>
+  <noscript>需要启用 JavaScript 才能游玩。</noscript>
+  
+</body>
+</html>
+
